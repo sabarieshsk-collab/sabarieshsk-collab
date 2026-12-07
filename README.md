@@ -159,6 +159,14 @@ My work spans responsive web applications, distributed backend services, and AI 
       <p>🔗 <a href="https://github.com/sabarieshsk-collab/AI-Lead-Qualification-Agent"><b>View Repository →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3>💰 SpendWise AI – Smart Financial Assistant</h3>
+      <p>An AI-powered personal finance management platform that helps users track transactions, manage monthly budgets, monitor savings goals, manage loans and subscriptions, and receive intelligent financial insights through an AI assistant.</p>
+      <p><b>Tech Stack:</b> <code>React</code> • <code>Vite</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>Express</code> • <code>MongoDB Atlas</code> • <code>OpenRouter</code> • <code>n8n</code></p>
+      <p>🔗 <a href="https://github.com/sabarieshsk-collab/SpendWise-AI"><b>View Repository →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <br/>
