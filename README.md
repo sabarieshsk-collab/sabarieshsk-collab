@@ -152,15 +152,13 @@ My work spans responsive web applications, distributed backend services, and AI 
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" valign="top">
+    <td width="50%" valign="top">
       <h3>🤖 AI Lead Qualification Agent</h3>
       <p><b>AI-powered Inbound Lead Qualification Platform</b> — an autonomous qualification and classification workflow utilizing web intelligence and LLMs to evaluate prospect business fit, categorize lead archetypes, and automate personalized responses.</p>
       <p><b>Tech Stack:</b> <code>n8n</code> • <code>OpenAI</code> • <code>Firecrawl</code> • <code>Gmail</code></p>
       <p>🔗 <a href="https://github.com/sabarieshsk-collab/AI-Lead-Qualification-Agent"><b>View Repository →</b></a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" valign="top">
+    <td width="50%" valign="top">
       <h3>💰 SpendWise AI – Smart Financial Assistant</h3>
       <p>An AI-powered personal finance management platform that helps users track transactions, manage monthly budgets, monitor savings goals, manage loans and subscriptions, and receive intelligent financial insights through an AI assistant.</p>
       <p><b>Tech Stack:</b> <code>React</code> • <code>Vite</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>Express</code> • <code>MongoDB Atlas</code> • <code>OpenRouter</code> • <code>n8n</code></p>
