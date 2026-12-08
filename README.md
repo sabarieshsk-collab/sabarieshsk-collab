@@ -163,7 +163,7 @@ My projects explore web interfaces, REST APIs, **Generative AI**, **LLM applicat
       <h3>⚖️ FairLens</h3>
       <p><b>AI-powered Hiring Fairness &amp; Compliance Platform</b> — designed to identify potential recruitment bias, promote equitable hiring practices, and support compliance through AI-driven evaluation.</p>
       <p><b>Tech Stack:</b> <code>React</code> • <code>Node.js</code> • <code>Express</code> • <code>MongoDB</code></p>
-      <p>🔗 <a href="https://github.com/sabarieshsk-collab/Fairlens"><b>View Repository →</b></a></p>
+      <p>🔗 <a href="https://github.com/sabarieshsk-collab/Fairlens"><b>View Repository →</b></a> &nbsp;|&nbsp; 🌐 <a href="https://fairlens-jc2r.vercel.app/login"><b>Live Demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 LexChain eVault</h3>
